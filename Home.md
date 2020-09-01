@@ -1,1 +1,1 @@
-Welcome to the city-m wiki!
+Welcome to the Pretzel Hunt App wiki!
